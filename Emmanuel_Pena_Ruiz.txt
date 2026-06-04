@@ -1,0 +1,4 @@
+Nombre: Emmanuel Peña Ruiz
+Edad: 21
+Fecha de nacimiento: 08-04-2005
+Color favorito: Blanco
